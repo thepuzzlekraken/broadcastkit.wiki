@@ -1,5 +1,8 @@
 # Panasonic
-The Go API binding for the Panasonic AW protocol allows direct communication with Panasonic AW series cameras. It provides a set of functions to interface with the camera's controls, enabling precise command execution and status retrieval in Go applications.
+The Go API binding for the Panasonic AW protocol provides direct control over camera status, movement, and settings, matching the capabilities of a physical remote panel. It also allows for receiving notifications on camera status and any changes to it.
+
+## Go Binding Camera Architecture
+![Go Binding Camera Architecture](./go_api.png)
 
 ## Example
 ```
