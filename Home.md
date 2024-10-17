@@ -4,7 +4,7 @@ This API collection provides Go developers with bindings for a range of broadcas
 
 ## Supported Hardware
 ### Panasonic
-- [Remote control of AW PTZ cameras](Panasonic.md)
+- [Remote control of AW PTZ cameras](./Panasonic)
 ### Blackmagicdesign
 - Remote control of video hubs
 - Remote control of ATEM Production Switchers
