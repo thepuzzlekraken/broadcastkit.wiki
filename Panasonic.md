@@ -1,10 +1,12 @@
 # Panasonic
+
+## AW-PTZ Cameras
 The Go API binding for the Panasonic AW protocol provides direct control over camera status, movement, and settings, matching the capabilities of a physical remote panel. It also allows for receiving notifications on camera status and any changes to it.
 
-## Architecture
+### Architecture
 ![Go Binding Camera Architecture](./go_api.png)
 
-## Example
+### Example
 
 This example demonstrates how to use the Panasonic AW API binding in Go.
 
@@ -37,7 +39,7 @@ func main() {
     }
 }
 ```
-## Breaking Down the Example
+### Breaking Down the Example
 ```
 cam1 := panasonic.CameraClient{
         Remote: netip.MustParseAddrPort("192.0.2.10:80"),
